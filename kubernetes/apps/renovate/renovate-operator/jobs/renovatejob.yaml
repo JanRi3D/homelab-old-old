@@ -18,7 +18,7 @@ spec:
     appIdSecretKey: APP_ID
     installationIdSecretKey: INSTALL_ID
     pemSecretKey: PEM
-  image: ghcr.io/renovatebot/renovate:45.3.2
+  image: ghcr.io/renovatebot/renovate:45.4.0
   parallelism: 1
   provider:
     name: github
